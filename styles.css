@@ -1,0 +1,27 @@
+/* Estilos propios — solo lo que Bootstrap no cubre */
+
+body {
+  background: #f0f2f5;
+}
+
+/* Caja de resultado reutilizable */
+.resultado {
+  padding: 10px 14px;
+  background: #f8f9fa;
+  border-left: 3px solid #0d6efd;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Clases que JS agrega y quita */
+.resaltado {
+  background: #fff3cd;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.oculto {
+  display: none;
+}

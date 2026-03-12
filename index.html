@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<title>DOM - Ejemplos Básicos</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+	<div class="container" style="max-width: 680px;">
+
+		<h1 class="fw-bold mb-1 mt-4">DOM <span class="text-primary">Ejemplos Básicos</span></h1>
+		<p class="text-muted mb-4">HTML + Bootstrap + JavaScript - un ejemplo por concepto</p>
+
+		<!-- 1. textContent -->
+		<div class="card mb-3">
+			<div class="card-body">
+				<h2 class="card-title fs-6 fw-bold">1. Cambiar texto - textContent</h2>
+				<p class="card-text text-muted small">Seleccionar un elemento y cambiar su texto desde JS.</p>
+
+				<div id="texto-1" class="mb-2">Texto original</div>
+				<button class="btn btn-primary btn-sm"   data-accion="cambiar-texto">Cambiar</button>
+				<button class="btn btn-secondary btn-sm" data-accion="reset-texto">Reset</button>
+			</div>
+		</div>
+
+        <div class="card mb-3 bg-dark text-white">
+			<div class="card-body">
+				<h2 class="card-title fs-6 fw-bold ">1. Cambiar texto - textContent</h2>
+				<p class="card-text text-white small">Seleccionar un elemento y cambiar su texto desde JS.</p>
+
+				<div id="texto-1b" class="mb-2">Texto original</div>
+				<button class="btn btn-danger"  data-accion="cambiar-textob">Sisas Profe</button>
+				<button class="btn btn-warning" data-accion="reset-textob">Nonas Profe</button>
+			</div>
+		</div>
+
+		<!-- 2. innerHTML -->
+		<div class="card mb-3">
+			<div class="card-body">
+				<h2 class="card-title fs-6 fw-bold">2. Insertar HTML - innerHTML</h2>
+				<p class="card-text text-muted small">Como textContent pero acepta etiquetas HTML dentro del string.</p>
+
+				<div id="caja-html" class="resultado mb-2">Contenido inicial</div>
+				<button class="btn btn-primary btn-sm"   data-accion="insertar-html">Insertar HTML</button>
+				<button class="btn btn-secondary btn-sm" data-accion="reset-html">Reset</button>
+			</div>
+		</div>
+
+		<div class="card mb-3">
+			<div class="card-body">
+				<h2 class="card-title fs-6 fw-bold">2. Insertar HTML - innerHTML</h2>
+				<p class="card-text text-muted small">Como textContent pero acepta etiquetas HTML dentro del string.</p>
+
+				<div id="caja-htmlb" class="resultado mb-2">Contenido inicial</div>
+				<button class="btn btn-secondary btn-sm"   data-accion="insertar-htmlb">Peguelo</button>
+				<button class="btn btn-danger btn-sm" data-accion="reset-htmlb">Repitalo</button>
+			</div>
+		</div>
+        
+         <!-- 3. Leer un input - .value -->
+		<div class="card mb-3">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold">3. Leer un input - .value</h2>
+                <p class="card-text text-muted small">Obtener el texto que escribió el usuario con la propiedad value.</p>
+
+                <div class="d-flex gap-2 mb-2">
+                    <input type="text" id="input-3" class="form-control form-control-sm" placeholder="Escribe algo...">
+                    <button class="btn btn-primary btn-sm"   data-accion="leer-input">Mostrar</button>
+                </div>
+                <div class="resultado" id="resultado-3">- aquí aparece el resultado -</div>
+            </div>
+        </div>
+        
+        <div class="card mb-3 border-warning">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold text-warning">3. Leer un input - .value</h2>
+                <p class="card-text text-muted small">Obtener el texto que escribió el usuario con la propiedad value.</p>
+
+                <div class="d-flex gap-2 mb-2">
+                    <input type="text" id="input-3b" class="form-control border-warning" placeholder="Escriba pues...">
+                    <button class="btn btn-warning" data-accion="leer-inputb">Píllelo</button>
+                </div>
+                <div class="resultado fw-bold" id="resultado-3b">- hágale, escriba -</div>
+            </div>
+        </div>
+    
+        <!-- 4. Clases - classList -->
+        <div class="card mb-3">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold">4. Clases - classList</h2>
+                <p class="card-text text-muted small">JS agrega o quita clases. CSS define cómo se ve cada estado.</p>
+
+                <span id="texto-clase" class="d-inline-block mb-2">Este texto cambia de estilo</span>
+                <div>
+                    <button class="btn btn-primary btn-sm"   data-accion="clase-add">add</button>
+                    <button class="btn btn-secondary btn-sm" data-accion="clase-remove">remove</button>
+                    <button class="btn btn-success btn-sm"   data-accion="clase-toggle">toggle</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card mb-3 border-danger">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold text-danger">4. Clases - classList</h2>
+                <p class="card-text text-muted small">JS agrega o quita clases. CSS define cómo se ve cada estado.</p>
+
+                <span id="texto-claseb" class="d-inline-block mb-2 text-danger">Este texto cambia de estilo</span>
+                <div>
+                    <button class="btn btn-dark" data-accion="clase-addb">Póngala</button>
+                    <button class="btn btn-outline-danger" data-accion="clase-removeb">Quítela</button>
+                    <button class="btn btn-danger" data-accion="clase-toggleb">Intercámbiela</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. Estilos directos - element.style -->
+        <div class="card mb-3">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold">5. Estilos directos - element.style</h2>
+                <p class="card-text text-muted small">Cambiar estilos desde JS. Nota: background-color → backgroundColor.</p>
+
+                <div id="caja-color" class="resultado mb-2">Mi color de fondo cambia</div>
+                <button class="btn btn-primary btn-sm"   data-accion="color-azul">Azul</button>
+                <button class="btn btn-success btn-sm"   data-accion="color-verde">Verde</button>
+                <button class="btn btn-danger btn-sm"    data-accion="color-rojo">Rojo</button>
+                <button class="btn btn-secondary btn-sm" data-accion="color-reset">Reset</button>
+            </div>
+        </div>
+
+        <div class="card mb-3 border-info">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold text-info">5. Estilos directos - element.style</h2>
+                <p class="card-text text-muted small">Cambiar estilos desde JS. Nota: background-color → backgroundColor.</p>
+
+                <div id="caja-colorb" class="resultado mb-2 shadow-sm">Mi color de fondo cambia</div>
+                <button class="btn btn-outline-primary" data-accion="color-azulb">Azulito</button>
+                <button class="btn btn-outline-success" data-accion="color-verdeb">Verdecito</button>
+                <button class="btn btn-outline-danger" data-accion="color-rojob">Rojito</button>
+                <button class="btn btn-dark" data-accion="color-resetb">Paila (Reset)</button>
+            </div>
+        </div>
+
+        <!-- 6. Escuchar eventos - addEventListener -->
+        <div class="card mb-3">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold">6. Escuchar eventos - addEventListener</h2>
+                <p class="card-text text-muted small">La forma correcta de reaccionar a acciones del usuario.</p>
+
+                <button id="btn-click" class="btn btn-primary btn-sm mb-2">Haz click aquí</button>
+                <div class="resultado" id="resultado-6">- sin clicks aún -</div>
+            </div>
+        </div>
+
+        <div class="card mb-3 bg-light">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold">6. Escuchar eventos - addEventListener</h2>
+                <p class="card-text text-muted small">La forma correcta de reaccionar a acciones del usuario.</p>
+
+                <button id="btn-clickb" class="btn btn-warning mb-2 rounded-pill">Toque aquí pues</button>
+                <div class="resultado text-primary" id="resultado-6b">- cero toques -</div>
+            </div>
+        </div>
+
+        <!-- 7. Tiempo real - evento input -->
+        <div class="card mb-3">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold">7. Tiempo real - evento input</h2>
+                <p class="card-text text-muted small">Se dispara en cada tecla. Ideal para búsquedas y contadores.</p>
+
+                <input type="text" id="input-live" class="form-control form-control-sm mb-2" placeholder="Escribe aquí...">
+                <div class="resultado" id="resultado-7">- empieza a escribir -</div>
+            </div>
+        </div>
+
+        <div class="card mb-3 border-success">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold text-success">7. Tiempo real - evento input</h2>
+                <p class="card-text text-muted small">Se dispara en cada tecla. Ideal para búsquedas y contadores.</p>
+
+                <input type="text" id="input-liveb" class="form-control mb-2 border-success" placeholder="Tecléele con confianza...">
+                <div class="resultado bg-success text-white" id="resultado-7b">- esperando... -</div>
+            </div>
+        </div>
+
+        <!-- 8. Crear elementos - createElement -->
+        <div class="card mb-3">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold">8. Crear elementos - createElement</h2>
+                <p class="card-text text-muted small">Crear un nodo HTML desde JS y agregarlo al DOM con appendChild.</p>
+
+                <ul id="mi-lista" class="mb-2">
+                    <li>Item inicial</li>
+                </ul>
+                <button class="btn btn-success btn-sm"   data-accion="agregar-item">+ Agregar</button>
+                <button class="btn btn-secondary btn-sm" data-accion="reset-lista">Reset</button>
+            </div>
+        </div>
+
+        <div class="card mb-3 border-dark">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold">8. Crear elementos - createElement</h2>
+                <p class="card-text text-muted small">Crear un nodo HTML desde JS y agregarlo al DOM con appendChild.</p>
+
+                <ul id="mi-listab" class="mb-2 list-group">
+                    <li class="list-group-item">Item inicial</li>
+                </ul>
+                <button class="btn btn-dark mt-2" data-accion="agregar-itemb">+ Échele otro</button>
+                <button class="btn btn-outline-danger mt-2" data-accion="reset-listab">Bórrelo todo</button>
+            </div>
+        </div>
+
+        <!-- 9. Eliminar elementos - remove() y closest() -->
+        <div class="card mb-3">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold">9. Eliminar - remove() y closest()</h2>
+                <p class="card-text text-muted small">closest() sube por el árbol DOM hasta encontrar el padre indicado.</p>
+
+                <ul id="lista-remove">
+                    <li>JavaScript  <button class="btn btn-danger btn-sm py-0" data-accion="eliminar-item">✕</button></li>
+                    <li>HTML5       <button class="btn btn-danger btn-sm py-0" data-accion="eliminar-item">✕</button></li>
+                    <li>CSS3        <button class="btn btn-danger btn-sm py-0" data-accion="eliminar-item">✕</button></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card mb-3 border-primary">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold text-primary">9. Eliminar - remove() y closest()</h2>
+                <p class="card-text text-muted small">closest() sube por el árbol DOM hasta encontrar el padre indicado.</p>
+
+                <ul id="lista-removeb" class="list-group">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">JavaScript  <button class="btn btn-warning btn-sm" data-accion="eliminar-itemb">P’afuera</button></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">HTML5       <button class="btn btn-warning btn-sm" data-accion="eliminar-itemb">P’afuera</button></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">CSS3        <button class="btn btn-warning btn-sm" data-accion="eliminar-itemb">P’afuera</button></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 10. Mostrar y ocultar - toggle -->
+        <div class="card mb-3">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold">10. Mostrar y ocultar - toggle</h2>
+                <p class="card-text text-muted small">La clase .oculto tiene display:none. JS la agrega y quita con toggle.</p>
+
+                <button class="btn btn-primary btn-sm mb-2" data-accion="toggle-panel">Mostrar / Ocultar</button>
+                <div id="panel" class="alert alert-info py-2 oculto">
+                    Este contenido aparece y desaparece.
+                    JS solo agrega o quita la clase - CSS hace el resto.
+                </div>
+            </div>
+        </div>
+
+        <div class="card mb-3 bg-dark text-white">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold">10. Mostrar y ocultar - toggle</h2>
+                <p class="card-text text-white-50 small">La clase .oculto tiene display:none. JS la agrega y quita con toggle.</p>
+
+                <button class="btn btn-light mb-2" data-accion="toggle-panelb">Muestre / Esconda</button>
+                <div id="panelb" class="alert alert-warning py-2 oculto text-dark">
+                    Uy, aquí estoy. Severa magia, ¿no?
+                </div>
+            </div>
+        </div>
+
+		<!-- 11. querySelectorAll -->
+		<div class="card mb-3">
+			<div class="card-body">
+				<h2 class="card-title fs-6 fw-bold">11. Varios elementos - querySelectorAll</h2>
+				<p class="card-text text-muted small">Selecciona todos los que coincidan. Retorna una NodeList.</p>
+
+				<ul class="mb-2">
+					<li class="fruta">Manzana</li>
+					<li class="fruta">Banano</li>
+					<li class="fruta">Naranja</li>
+				</ul>
+				<button class="btn btn-warning btn-sm"   data-accion="resaltar-frutas">Resaltar todas</button>
+				<button class="btn btn-secondary btn-sm" data-accion="quitar-frutas">Quitar</button>
+			</div>
+		</div>
+
+        <div class="card mb-3 border-success">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold text-success">11. Varios elementos - querySelectorAll</h2>
+                <p class="card-text text-muted small">Selecciona todos los que coincidan. Retorna una NodeList.</p>
+
+                <ul class="mb-2 list-group">
+                    <li class="frutab list-group-item list-group-item-success">Chontaduro</li>
+                    <li class="frutab list-group-item list-group-item-success">Lulo</li>
+                    <li class="frutab list-group-item list-group-item-success">Guanábana</li>
+                </ul>
+                <button class="btn btn-success mt-2" data-accion="resaltar-frutasb">Alumbre todo eso</button>
+                <button class="btn btn-outline-danger mt-2" data-accion="quitar-frutasb">Apague y vámonos</button>
+            </div>
+        </div>
+
+
+		<!-- 12. dataset -->
+		<div class="card mb-3">
+			<div class="card-body">
+				<h2 class="card-title fs-6 fw-bold">12. Datos en HTML - data-* y dataset</h2>
+				<p class="card-text text-muted small">Guardar información en atributos del HTML y leerla desde JS.</p>
+
+				<ul id="lista-productos" class="mb-2">
+					<li class="producto" data-precio="85000"  data-nombre="Mouse"   style="cursor:pointer">Mouse</li>
+					<li class="producto" data-precio="150000" data-nombre="Teclado" style="cursor:pointer">Teclado</li>
+					<li class="producto" data-precio="320000" data-nombre="Monitor" style="cursor:pointer">Monitor</li>
+				</ul>
+				<div class="resultado" id="resultado-12">- haz click en un producto -</div>
+			</div>
+		</div>
+
+        <div class="card mb-3 border-dark bg-light">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold text-dark">12. Datos en HTML - data-* y dataset</h2>
+                <p class="card-text text-muted small">Guardar información en atributos del HTML y leerla desde JS.</p>
+
+                <ul id="lista-productosb" class="mb-2 list-group">
+                    <li class="productob list-group-item list-group-item" data-precio="3500"  data-nombre="Empanada de carne" style="cursor:pointer">🥟 Empanada</li>
+                    <li class="productob list-group-item list-group-item" data-precio="2000" data-nombre="Tinto" style="cursor:pointer">☕ Tinto</li>
+                    <li class="productob list-group-item list-group-item" data-precio="25000" data-nombre="Bandeja Paisa" style="cursor:pointer">🍛 Bandeja Paisa</li>
+                </ul>
+                <div class="resultado fw-bold text-danger mt-2" id="resultado-12b">- toque el menú a ver qué va a pedir -</div>
+            </div>
+        </div>
+
+		<!-- 13. disabled -->
+		<div class="card mb-3">
+			<div class="card-body">
+				<h2 class="card-title fs-6 fw-bold">13. Habilitar inputs - .disabled</h2>
+				<p class="card-text text-muted small">Propiedad booleana: true = deshabilitado, false = habilitado.</p>
+
+				<input type="text" id="input-dis" class="form-control form-control-sm mb-2" placeholder="Deshabilitado" disabled>
+				<button class="btn btn-success btn-sm"   data-accion="habilitar">Habilitar</button>
+				<button class="btn btn-secondary btn-sm" data-accion="deshabilitar">Deshabilitar</button>
+			</div>
+		</div>
+
+        <div class="card mb-3 border-secondary">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold text-secondary">13. Habilitar inputs - .disabled</h2>
+                <p class="card-text text-muted small">Propiedad booleana: true = deshabilitado, false = habilitado.</p>
+
+                <input type="text" id="input-disb" class="form-control mb-2" placeholder="Uy, estoy bloqueado..." disabled>
+                <button class="btn btn-primary" data-accion="habilitarb">Póngalo a camellar</button>
+                <button class="btn btn-dark" data-accion="deshabilitarb">Frene ahí</button>
+            </div>
+        </div>
+
+
+		<!-- 14. submit -->
+		<div class="card mb-3">
+			<div class="card-body">
+				<h2 class="card-title fs-6 fw-bold">14. Formulario - evento submit</h2>
+				<p class="card-text text-muted small">preventDefault() evita que la página recargue al enviar.</p>
+
+				<form id="mi-form" class="row g-2 mb-2">
+					<div class="col-auto">
+						<input type="text"  name="nombre" class="form-control form-control-sm" placeholder="Tu nombre" required>
+					</div>
+					<div class="col-auto">
+						<input type="email" name="email"  class="form-control form-control-sm" placeholder="Tu email" required>
+					</div>
+					<div class="col-auto">
+						<button type="submit" class="btn btn-primary btn-sm">Enviar</button>
+					</div>
+				</form>
+				<div class="resultado" id="resultado-14">- llena el formulario y envía -</div>
+			</div>
+		</div>
+
+        <div class="card mb-3 border-info">
+            <div class="card-body">
+                <h2 class="card-title fs-6 fw-bold text-info">14. Formulario - evento submit</h2>
+                <p class="card-text text-muted small">preventDefault() evita que la página recargue al enviar.</p>
+
+                <form id="mi-formb" class="row g-2 mb-2">
+                    <div class="col-md-5">
+                        <input type="text" name="apodo" class="form-control border-info" placeholder="¿Cómo le dicen?" required>
+                    </div>
+                    <div class="col-md-5">
+                        <input type="text" name="barrio" class="form-control border-info" placeholder="¿De qué barrio es?" required>
+                    </div>
+                    <div class="col-md-2">
+                        <button type="submit" class="btn btn-info text-white w-100">Cópielo</button>
+                    </div>
+                </form>
+                <div class="resultado bg-info text-white p-2 rounded" id="resultado-14b">- suelte el dato pues -</div>
+            </div>
+        </div>
+
+	</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
